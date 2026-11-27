@@ -1,0 +1,10 @@
+# Fichiers propres a chaque PC
+config.txt
+fenetre.txt
+abi_log.txt
+captures/
+A_SUPPRIMER/
+__pycache__/
+
+# Images du jeu (protegees) : le logiciel les retelecharge tout seul
+icones/

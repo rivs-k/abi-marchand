@@ -1,0 +1,8 @@
+numpy
+scipy
+soundcard
+soundfile
+librosa
+mss
+pillow
+winocr
