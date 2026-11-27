@@ -1,0 +1,194 @@
+# son | objet | taille   (★ = objet rouge)
+# Source : abibuilder.com/merchant (38 sons). 'son 1..10' = sons deja enregistres, 'id N' = pas encore de son enregistre
+son 1 | Amber Heart of Heaven ★ | 2x3
+son 1 | Blower | 2x2
+son 1 | Cannon Shell | 1x2
+son 1 | Capsule TV ★ | 2x3
+son 1 | Electric Drill | 2x2
+son 1 | Gold Block | 2x1
+son 1 | Handheld Calculator | 1x2
+son 1 | Handheld Receiver | 1x2
+son 1 | Handheld Salinity Meter | 1x1
+son 1 | Heavenly Sphere ★ | 2x2
+son 1 | Hefra Egg ★ | 2x2
+son 1 | Hydraulic Rebar Cutter | 3x2
+son 1 | Hydraulic Wrench | 2x1
+son 1 | Infrared Therapy Lamp | 2x2
+son 1 | Lyre ★ | 2x2
+son 1 | MRID Clamshell Laptop ★ | 2x2
+son 1 | Ni-Cd Battery Pack | 1x1
+son 1 | Pipe Wrench | 2x1
+son 1 | Porcelain | 2x2
+son 1 | Prototype Calculation Module ★ | 2x2
+son 1 | Quantum 2000 Toy Robot ★ | 2x3
+son 1 | Raw Diamond Ore | 1x2
+son 1 | Sergey 1 Satellite Model | 2x1
+son 1 | Silver Badge | 1x1
+son 1 | Skyhook Synchronized Array Mirror ★ | 1x2
+son 1 | Solar Charger | 1x1
+son 1 | Spur | 2x1
+son 1 | Three-Axis Gyro Controller Prototype ★ | 3x2
+son 1 | Toolkit | 2x2
+son 2 | "Dawn" ★ | 3x2
+son 2 | Aerospace Navigator ★ | 3x2
+son 2 | Ancient Golden Mask Replica ★ | 2x3
+son 2 | Blood Glucose Meter Set | 2x1
+son 2 | Capacitance Analyzer | 1x2
+son 2 | EEG ★ | 2x2
+son 2 | Electronic Stethoscope | 1x2
+son 2 | GU-470 Portable Recorder | 1x2
+son 2 | Gilded Cage Music Box ★ | 2x3
+son 2 | Gold Pen | 1x1
+son 2 | Gold Watch | 1x1
+son 2 | Gungnir Blueprint Fragments | 2x2
+son 2 | Handheld Tester | 1x2
+son 2 | Jade Bracelet | 1x1
+son 2 | Magnesium Flint | 1x1
+son 2 | Medical Scissors | 1x1
+son 2 | Metal Heart | 2x2
+son 2 | Military Tool Kit | 2x1
+son 2 | Peacock Fan ★ | 2x2
+son 2 | Personal Digital Assistant | 1x2
+son 2 | Phaethon's Clock ★ | 2x2
+son 2 | Real Matrix ★ | 2x2
+son 2 | Space Boy Comic | 1x2
+son 2 | Space Lab Toybox | 3x2
+son 2 | T-008 ★ | 1x3
+son 2 | T-147 Individual Communication Device | 1x2
+son 2 | Toland Access Card | 1x1
+son 2 | Voice of Civilization Gold Record ★ | 2x2
+son 2 | Voss' Journal | 1x2
+son 2 | Watch | 1x1
+son 3 | Emerald Flute ★ | 1x3
+son 3 | Mutant Heart Sample | 2x3
+son 3 | Northern Stars Amber Drink ★ | 2x2
+son 3 | Vase ★ | 2x2
+son 4 | Air Tightness Tester | 2x1
+son 4 | Antenna | 2x2
+son 4 | Automated External Defibrillator | 2x2
+son 4 | Camera | 1x1
+son 4 | Chip Processor | 1x1
+son 4 | DVD | 2x1
+son 4 | Data Cable | 2x1
+son 4 | Flashlight | 2x1
+son 4 | Floppy Drive | 2x1
+son 4 | Game Cartridge | 1x1
+son 4 | Game Console | 1x2
+son 4 | Gas Analyzer | 1x2
+son 4 | Gimbal | 1x1
+son 4 | Gold Phone | 1x1
+son 4 | Insulin Pump | 1x1
+son 4 | Laptop Computer | 2x2
+son 4 | Laser Pointer Module | 2x2
+son 4 | Leveler | 2x1
+son 4 | Light Meter | 1x1
+son 4 | Oscilloscope | 2x1
+son 4 | Palladium Wire | 2x2
+son 4 | RAM | 1x1
+son 4 | Radio | 2x1
+son 4 | Receiver | 1x2
+son 4 | Signal Jammer | 1x2
+son 4 | TI Module ★ | 2x1
+son 4 | Target Positioning Module ★ | 2x2
+son 4 | Thermometer | 1x1
+son 4 | UPS Unit | 3x2
+son 4 | VGA Display Cable | 2x1
+son 4 | Vector Processor | 3x2
+son 4 | Video Camera | 2x2
+son 4 | Wave Filter | 1x1
+son 5 | "Destiny" Gold Clay Tablet ★ | 3x2
+son 5 | Car Battery | 3x2
+son 5 | Titanium Alloy Plate | 2x3
+son 5 | Utopia ★ | 2x3
+son 6 | Gold Cheetah Statue | 2x1
+son 6 | Gold Lion Statue ★ | 3x2
+son 7 | Gold Cube | 1x1
+son 7 | Gold Cup | 1x2
+son 7 | Gold Snake ★ | 2x2
+son 7 | K7-L Cipher Machine | 2x2
+son 7 | Majestic Sculpture ★ | 2x3
+son 7 | Military Canteen | 2x1
+son 7 | Mutated Tissue Mass | 1x1
+son 7 | Optoelectronic Hyperspace Model ★ | 2x2
+son 7 | Plaster Sculpture | 2x3
+son 8 | Antique Teapot ★ | 2x2
+son 9 | Double-Neck Lute ★ | 2x3
+son 9 | Studio Monitor | 2x2
+son 10 | Brooch | 1x1
+son 10 | Diamond Ring | 1x1
+son 10 | Gem Necklace ★ | 2x2
+son 10 | Pocket Watch | 1x1
+son 10 | Silver Chain | 1x1
+son 10 | Star of Kamona Pendant ★ | 2x2
+id 1 | Film Stock | 2x2
+id 1 | Kerosene Lamp | 1x2
+id 1 | Oil | 1x2
+id 2 | Fuel Tank | 2x3
+id 2 | High Energy Fuel | 2x2
+id 2 | Oil Drum | 2x2
+id 2 | Portable Fuel Canister | 1x2
+id 2 | Propane Tank | 2x2
+id 3 | Camping Tarp | 2x1
+id 3 | Large-Caliber Artillery Gunpowder Pack | 3x2
+id 3 | Nitrocellulose | 2x2
+id 3 | Paracord | 2x2
+id 4 | Impact-resistant Hard Rubber | 2x2
+id 5 | Bag of Cement | 2x2
+id 7 | Rubber Pad | 2x2
+id 8 | Acoustic Panel | 2x2
+id 8 | Record Player | 2x2
+id 8 | Vintage Typewriter | 2x2
+id 8 | Wood Board | 2x1
+id 9 | Bios. | 1x1
+id 9 | Disinfectant | 1x1
+id 9 | Glucose Injection | 1x1
+id 9 | Hearing Aid | 1x1
+id 9 | High Power Flashlight | 2x1
+id 9 | Lens | 1x1
+id 9 | Portable Transceiver | 1x2
+id 9 | Rangefinder Binoculars | 2x1
+id 9 | Safety Hammer | 1x1
+id 9 | Sound-Muffling Cotton | 3x2
+id 9 | Weapon Parts | 2x1
+id 11 | Power Cable | 2x1
+id 12 | Graphics Card | 2x1
+id 12 | PSU | 2x2
+id 12 | SSD | 1x1
+id 13 | Broken LCD | 2x1
+id 13 | Working LCD | 2x1
+id 15 | Battery | 1x1
+id 15 | D-size Battery | 1x1
+id 16 | Solar Panel | 1x1
+id 17 | Arched Corrugated Steel Plate | 2x2
+id 17 | Battery-Powered Positive Electrode Module | 3x2
+id 17 | Camping Stove | 2x2
+id 17 | Glue Gun | 2x1
+id 17 | Handheld Fill Light | 1x2
+id 17 | Hydraulic Expander | 2x3
+id 17 | Oil Bottle | 2x1
+id 17 | Pipe Cleaning Kit | 1x2
+id 17 | Portable Jack | 2x1
+id 19 | Toolbox | 2x1
+id 20 | Blowtorch | 1x2
+id 21 | Photo Frame | 2x1
+id 23 | Bag of Fertilizer | 2x2
+id 24 | Blocker Injector | 1x1
+id 24 | Deluxe Tea Set | 2x2
+id 24 | Pheromone Test Kit | 3x2
+id 25 | Lute | 2x2
+id 26 | Gold-rimmed Glasses | 2x1
+id 26 | Syringe | 1x1
+id 27 | Medical Sponge | 1x1
+id 29 | Commemorative Coin | 1x1
+id 29 | Gold Bracelet | 1x1
+id 31 | Desk Clock | 1x2
+id 34 | Stamp Album | 2x2
+id 35 | Document | 2x1
+id 35 | Dried Flower Bookmark | 1x1
+id 35 | Mutant Evolution Sketch | 2x2
+id 35 | Stamp | 1x1
+id 37 | Bundle of Rice Paper | 1x2
+id 37 | Folder | 2x1
+id 37 | Hardcover | 1x2
+id 38 | Classic Radio | 2x1
+id 38 | Military Radio | 2x2
