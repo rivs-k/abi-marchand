@@ -2,7 +2,7 @@
 cd /d "%~dp0"
 echo Lancement... > abi_log.txt
 where python >> abi_log.txt 2>&1
-python -c "import soundcard, soundfile, librosa, mss, scipy, winocr, PIL" >> abi_log.txt 2>&1 || (
+python -c "import soundcard, soundfile, mss, scipy, winocr, PIL" >> abi_log.txt 2>&1 || (
   echo Installation des dependances, patiente...
   pip install -r requirements.txt >> abi_log.txt 2>&1
 )
