@@ -1,10 +1,19 @@
 # Fichiers propres a chaque PC
 config.txt
 fenetre.txt
+partie.txt
 abi_log.txt
-captures/
+/captures/
 A_SUPPRIMER/
+A_PUBLIER_GITHUB/
 __pycache__/
 
 # Images du jeu (protegees) : le logiciel les retelecharge tout seul
 icones/
+
+# Sons enregistres dans le jeu et sons appris : restent sur ton PC
+sons/
+apprentissage/
+
+# Donnees du marchand decompressees (sur GitHub : marchand_donnees.json.gz.b64)
+marchand_donnees.json

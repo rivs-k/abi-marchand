@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="542" viewBox="0 0 860 542" font-family="Bahnschrift, 'Segoe UI', 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif">
+<rect x="0.5" y="0.5" width="859" height="541" fill="#0e0f0f" stroke="#434445"/>
+<rect x="1" y="1" width="858" height="38" fill="#151716"/>
+<rect x="1" y="1" width="4" height="38" fill="#c5562f"/>
+<line x1="1" y1="39.5" x2="859" y2="39.5" stroke="#434445"/>
+<text x="18" y="26" font-size="17" font-weight="700" fill="#d6d9d6" letter-spacing="1">L'OUTIL EN ACTION</text>
+<text x="842" y="26" font-size="13" font-style="italic" fill="#5f665f" text-anchor="end">The tool in action</text>
+<path d="M8 520 V534 H22" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<path d="M852 520 V534 H838" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<rect x="43" y="55" width="488" height="464" fill="none" stroke="#434445"/>
+<svg x="44" y="56" width="486" height="462" viewBox="0 0 845 803">
+<rect x="0" y="0" width="845" height="803" fill="#434445"/>
+<rect x="1" y="1" width="843" height="801" fill="#0e0f0f"/>
+<rect x="1" y="1" width="843" height="51" fill="#151716"/>
+<rect x="1" y="1" width="6" height="51" fill="#c5562f"/>
+<rect x="7" y="1" width="346" height="51" fill="#151716"/>
+<text x="184" y="35" font-size="25" font-weight="700" fill="#d6d9d6" text-anchor="middle" textLength="310" lengthAdjust="spacingAndGlyphs">MARCHAND DE TERRAIN</text>
+<rect x="353" y="13" width="127" height="27" fill="#151716"/>
+<text x="421" y="32" font-size="17" fill="#5f665f" text-anchor="middle" textLength="116" lengthAdjust="spacingAndGlyphs">ABI · assistant</text>
+<rect x="790" y="8" width="54" height="37" fill="#151716"/>
+<text x="818.5" y="35" font-size="25" fill="#98a498" text-anchor="middle" textLength="21" lengthAdjust="spacingAndGlyphs">✕</text>
+<rect x="1" y="52" width="843" height="1" fill="#434445"/>
+<rect x="1" y="53" width="843" height="749" fill="#0e0f0f"/>
+<rect x="1" y="53" width="407" height="749" fill="#0e0f0f"/>
+<rect x="11" y="68" width="387" height="50" fill="#0e0f0f"/>
+<svg x="11" y="68" width="387" height="50" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="0.5" y="0.5" width="124.0" height="48.0" fill="#151716" stroke="#434445" stroke-width="1"/>
+<text x="15" y="34" font-size="21" font-weight="700" fill="#98a498" textLength="97" lengthAdjust="spacingAndGlyphs">✓ GRILLE</text>
+<rect x="131.5" y="0.5" width="124.0" height="48.0" fill="#151716" stroke="#434445" stroke-width="1"/>
+<text x="136" y="34" font-size="21" font-weight="700" fill="#98a498" textLength="116" lengthAdjust="spacingAndGlyphs">✓ VALIDER</text>
+<rect x="262.5" y="0.5" width="124.0" height="48.0" fill="#2c1710" stroke="#c5562f" stroke-width="1"/>
+<rect x="262.5" y="46.5" width="124.0" height="3.0" fill="#c5562f"/>
+<text x="269" y="34" font-size="21" font-weight="700" fill="#dd7a52" textLength="113" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3  GLISSER</text>
+</g></svg>
+<rect x="11" y="133" width="387" height="43" fill="#0e0f0f"/>
+<svg x="11" y="133" width="387" height="43" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="0.5" y="0.5" width="385.0" height="41.0" fill="#151716" stroke="#434445" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="5.0" height="42.0" fill="#dd7a52"/>
+<text x="19" y="29" font-size="17" font-weight="700" fill="#5f665f" textLength="63" lengthAdjust="spacingAndGlyphs">PARTIE</text>
+<text x="100" y="31" font-size="21" font-weight="700" fill="#dd7a52" textLength="277" lengthAdjust="spacingAndGlyphs">CONFINEMENT · ARSENAL</text>
+</g></svg>
+<rect x="11" y="195" width="387" height="33" fill="#202221"/>
+<rect x="11" y="195" width="4" height="33" fill="#5f665f"/>
+<rect x="15" y="195" width="198" height="33" fill="#202221"/>
+<text x="113.5" y="217.5" font-size="17" font-weight="700" fill="#98a498" text-anchor="middle" textLength="171" lengthAdjust="spacingAndGlyphs">DETAIL DE LA CASE</text>
+<rect x="372" y="198" width="26" height="27" fill="#202221"/>
+<rect x="11" y="236" width="387" height="91" fill="#0e0f0f"/>
+<text x="13" y="260" font-size="23" fill="#d6d9d6" textLength="373" lengthAdjust="spacingAndGlyphs">Cargaison mystere peu commune </text>
+<text x="13" y="288" font-size="23" fill="#d6d9d6" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-  taille 2x3  -  270 000 koens</text>
+<text x="13" y="316" font-size="23" fill="#d6d9d6" textLength="192" lengthAdjust="spacingAndGlyphs">son : son 1 (87 %)</text>
+<rect x="11" y="339" width="387" height="348" fill="#0e0f0f"/>
+<svg x="11" y="339" width="387" height="348" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="0.5" y="0.5" width="385.0" height="76.0" fill="#151716" stroke="#434445" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="76.0" height="76.0" fill="#1b1d1c" stroke="#434445" stroke-width="1"/>
+<g transform="translate(5.0,4.0) scale(0.5234,0.5234)"><rect x="20" y="62" width="72" height="18" rx="6" fill="#aab0aa"/><polygon points="92,58 118,40 122,50 100,70" fill="#6e746e"/><polygon points="92,84 118,102 122,92 100,72" fill="#6e746e"/><rect x="8" y="64" width="16" height="14" fill="#c5562f"/></g>
+<rect x="1.5" y="73.5" width="74.0" height="2.0" fill="#5f665f"/>
+<text x="314" y="51" font-size="28" font-weight="700" fill="#e0b01f" textLength="65" lengthAdjust="spacingAndGlyphs">91 %</text>
+<text x="85" y="34" font-size="21" fill="#d6d9d6" textLength="162" lengthAdjust="spacingAndGlyphs">Hydraulic Rebar</text>
+<text x="85" y="61" font-size="21" fill="#d6d9d6" textLength="64" lengthAdjust="spacingAndGlyphs">Cutter</text>
+<rect x="0.5" y="87.5" width="385.0" height="76.0" fill="#3a1512" stroke="#434445" stroke-width="1"/>
+<rect x="0.5" y="87.5" width="76.0" height="76.0" fill="#2a100d" stroke="#c8372d" stroke-width="1"/>
+<g transform="translate(5.0,91.0) scale(0.5234,0.5234)"><circle cx="64" cy="64" r="49" fill="none" stroke="#aab0aa" stroke-width="6"/><circle cx="64" cy="64" r="34" fill="none" stroke="#6e746e" stroke-width="5"/><circle cx="64" cy="64" r="19" fill="none" stroke="#c8372d" stroke-width="4"/><circle cx="64" cy="64" r="8" fill="#c8372d"/></g>
+<rect x="1.5" y="160.5" width="74.0" height="2.0" fill="#c8372d"/>
+<text x="325" y="138" font-size="28" font-weight="700" fill="#ff8f80" textLength="54" lengthAdjust="spacingAndGlyphs">4 %</text>
+<text x="85" y="121" font-size="21" fill="#ff8f80" textLength="197" lengthAdjust="spacingAndGlyphs">★ Three-Axis Gyro</text>
+<text x="85" y="148" font-size="21" fill="#ff8f80" textLength="207" lengthAdjust="spacingAndGlyphs">Controller Prototype</text>
+<rect x="0.5" y="174.5" width="385.0" height="76.0" fill="#3a1512" stroke="#434445" stroke-width="1"/>
+<rect x="0.5" y="174.5" width="76.0" height="76.0" fill="#2a100d" stroke="#c8372d" stroke-width="1"/>
+<g transform="translate(5.0,178.0) scale(0.5234,0.5234)"><ellipse cx="64" cy="64" rx="50" ry="40" fill="#6e746e"/><ellipse cx="60" cy="64" rx="30" ry="26" fill="#282a29"/><circle cx="101" cy="55" r="5" fill="#c8372d"/><rect x="40" y="104" width="48" height="8" fill="#6e746e"/></g>
+<rect x="1.5" y="247.5" width="74.0" height="2.0" fill="#c8372d"/>
+<text x="326" y="225" font-size="28" font-weight="700" fill="#ff8f80" textLength="53" lengthAdjust="spacingAndGlyphs">2 %</text>
+<text x="85" y="222" font-size="21" fill="#ff8f80" textLength="146" lengthAdjust="spacingAndGlyphs">★ Capsule TV</text>
+<rect x="0.5" y="261.5" width="385.0" height="76.0" fill="#3a1512" stroke="#434445" stroke-width="1"/>
+<rect x="0.5" y="261.5" width="76.0" height="76.0" fill="#2a100d" stroke="#c8372d" stroke-width="1"/>
+<g transform="translate(5.0,265.0) scale(0.5234,0.5234)"><rect x="38" y="20" width="52" height="40" rx="8" fill="#aab0aa"/><circle cx="53" cy="37" r="5" fill="#c8372d"/><circle cx="75" cy="37" r="5" fill="#c8372d"/><rect x="32" y="64" width="64" height="44" rx="8" fill="#6e746e"/><line x1="64" y1="20" x2="64" y2="8" stroke="#aab0aa" stroke-width="4"/><circle cx="64" cy="8" r="6" fill="#c8372d"/></g>
+<rect x="1.5" y="334.5" width="74.0" height="2.0" fill="#c8372d"/>
+<text x="326" y="312" font-size="28" font-weight="700" fill="#ff8f80" textLength="53" lengthAdjust="spacingAndGlyphs">2 %</text>
+<text x="85" y="295" font-size="21" fill="#ff8f80" textLength="182" lengthAdjust="spacingAndGlyphs">★ Quantum 2000</text>
+<text x="85" y="322" font-size="21" fill="#ff8f80" textLength="105" lengthAdjust="spacingAndGlyphs">Toy Robot</text>
+</g></svg>
+<rect x="11" y="703" width="387" height="84" fill="#0e0f0f"/>
+<rect x="11" y="756" width="387" height="31" fill="#0e0f0f"/>
+<svg x="11" y="756" width="387" height="31" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="1.5" y="6.5" width="74.0" height="18.0" fill="#0e0f0f" stroke="#98a498" stroke-width="1"/>
+<text x="6" y="23" font-size="15" font-weight="700" fill="#98a498" textLength="66" lengthAdjust="spacingAndGlyphs">Clic case</text>
+<text x="81" y="23" font-size="17" fill="#5f665f" textLength="54" lengthAdjust="spacingAndGlyphs">details</text>
+<rect x="152.5" y="6.5" width="73.0" height="18.0" fill="#0e0f0f" stroke="#98a498" stroke-width="1"/>
+<text x="156" y="23" font-size="15" font-weight="700" fill="#98a498" textLength="64" lengthAdjust="spacingAndGlyphs">Clic droit</text>
+<text x="231" y="23" font-size="17" fill="#5f665f" textLength="54" lengthAdjust="spacingAndGlyphs">quitter</text>
+</g></svg>
+<rect x="11" y="703" width="387" height="41" fill="#202221"/>
+<text x="279" y="731" font-size="21" font-weight="700" fill="#98a498" text-anchor="middle" textLength="222" lengthAdjust="spacingAndGlyphs" xml:space="preserve">↻  NOUVELLE GRILLE</text>
+<rect x="408" y="53" width="1" height="749" fill="#434445"/>
+<rect x="409" y="53" width="435" height="749" fill="#0e0f0f"/>
+<rect x="419" y="72" width="415" height="33" fill="#202221"/>
+<rect x="419" y="72" width="4" height="33" fill="#5f665f"/>
+<rect x="423" y="72" width="232" height="33" fill="#202221"/>
+<text x="536" y="94.5" font-size="17" font-weight="700" fill="#98a498" text-anchor="middle" textLength="200" lengthAdjust="spacingAndGlyphs">STOCK DU MARCHAND</text>
+<rect x="686" y="75" width="148" height="27" fill="#202221"/>
+<text x="763.5" y="94" font-size="17" fill="#5f665f" text-anchor="middle" textLength="117" lengthAdjust="spacingAndGlyphs">28 cargaisons</text>
+<rect x="419" y="113" width="415" height="507" fill="#0e0f0f"/>
+<svg x="419" y="113" width="415" height="507" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="0.5" y="0.5" width="413.0" height="505.0" fill="#151716" stroke="#434445" stroke-width="1"/>
+<polyline points="46.0,1.0 46.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="92.0,1.0 92.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="138.0,1.0 138.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="184.0,1.0 184.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="230.0,1.0 230.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="276.0,1.0 276.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="322.0,1.0 322.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="368.0,1.0 368.0,506.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,46.0 414.0,46.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,92.0 414.0,92.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,138.0 414.0,138.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,184.0 414.0,184.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,230.0 414.0,230.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,276.0 414.0,276.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,322.0 414.0,322.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,368.0 414.0,368.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,414.0 414.0,414.0" fill="none" stroke="#222423" stroke-width="1"/>
+<polyline points="1.0,460.0 414.0,460.0" fill="none" stroke="#222423" stroke-width="1"/>
+<rect x="1.5" y="1.5" width="411.0" height="498.4" fill="none" stroke="#5f665f" stroke-width="1" stroke-dasharray="2 4"/>
+<polyline points="1.0,18.0 1.0,1.0 18.0,1.0" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<polyline points="1.0,483.4 1.0,500.4 18.0,500.4" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<polyline points="413.0,18.0 413.0,1.0 396.0,1.0" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<polyline points="413.0,483.4 413.0,500.4 396.0,500.4" fill="none" stroke="#e0b01f" stroke-width="2"/>
+<rect x="2.5" y="2.5" width="41.0" height="41.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="5" y="20" font-size="15" font-weight="700" fill="#7fb069" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="48.5" y="2.5" width="41.0" height="41.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="51" y="20" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="94.5" y="2.5" width="41.0" height="41.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="97" y="20" font-size="15" font-weight="700" fill="#d6d9d6" textLength="32" lengthAdjust="spacingAndGlyphs">Ene.</text>
+<rect x="140.5" y="2.5" width="87.0" height="41.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="143" y="20" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="170" y="39" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.3%</text>
+<rect x="370.5" y="2.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="373" y="20" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="2.5" y="48.5" width="87.0" height="41.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="5" y="66" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="31" y="85" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.0%</text>
+<rect x="94.5" y="48.5" width="87.0" height="41.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="97" y="66" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="123" y="85" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.0%</text>
+<rect x="186.5" y="48.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="189" y="66" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="2.5" y="94.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="5" y="112" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="48.5" y="94.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="51" y="112" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="94.5" y="94.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="97" y="112" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="140.5" y="94.5" width="41.0" height="87.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="143" y="112" font-size="15" font-weight="700" fill="#d6d9d6" textLength="36" lengthAdjust="spacingAndGlyphs">Mys.</text>
+<rect x="232.5" y="94.5" width="87.0" height="41.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="235" y="112" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="262" y="131" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.3%</text>
+<rect x="324.5" y="94.5" width="87.0" height="41.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="327" y="112" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="354" y="131" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.3%</text>
+<rect x="186.5" y="140.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="189" y="158" font-size="15" font-weight="700" fill="#d6d9d6" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<rect x="278.5" y="140.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="281" y="158" font-size="15" font-weight="700" fill="#d6d9d6" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<rect x="2.5" y="186.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="5" y="204" font-size="15" font-weight="700" fill="#d6d9d6" textLength="55" lengthAdjust="spacingAndGlyphs">Menag.</text>
+<text x="5" y="223" font-size="15" fill="#98a498" textLength="32" lengthAdjust="spacingAndGlyphs">100k</text>
+<rect x="94.5" y="186.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="97" y="204" font-size="15" font-weight="700" fill="#d6d9d6" textLength="50" lengthAdjust="spacingAndGlyphs">Inflam.</text>
+<rect x="186.5" y="232.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="189" y="250" font-size="15" font-weight="700" fill="#d6d9d6" textLength="50" lengthAdjust="spacingAndGlyphs">Inflam.</text>
+<rect x="278.5" y="232.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="281" y="250" font-size="15" font-weight="700" fill="#d6d9d6" textLength="50" lengthAdjust="spacingAndGlyphs">Inflam.</text>
+<rect x="2.5" y="278.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="5" y="296" font-size="15" font-weight="700" fill="#d6d9d6" textLength="50" lengthAdjust="spacingAndGlyphs">Inflam.</text>
+<rect x="278.5" y="324.5" width="87.0" height="133.0" fill="#211915" stroke="#c5562f" stroke-width="2"/>
+<text x="281" y="342" font-size="15" font-weight="700" fill="#7fb069" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<text x="307" y="453" font-size="15" fill="#dd7a52" textLength="53" lengthAdjust="spacingAndGlyphs">★4.0%</text>
+<text x="281" y="361" font-size="15" fill="#98a498" textLength="34" lengthAdjust="spacingAndGlyphs">270k</text>
+<rect x="2.5" y="370.5" width="87.0" height="87.0" fill="#1b1d1c" stroke="#333534" stroke-width="1"/>
+<text x="5" y="388" font-size="15" font-weight="700" fill="#d6d9d6" textLength="41" lengthAdjust="spacingAndGlyphs">Myst.</text>
+<rect x="94.5" y="278.5" width="87.0" height="133.0" fill="#232624" stroke="#98a498" stroke-width="2"/>
+<g transform="translate(97.0,282.5) scale(0.3125,0.3125)"><rect x="20" y="62" width="72" height="18" rx="6" fill="#aab0aa"/><polygon points="92,58 118,40 122,50 100,70" fill="#6e746e"/><polygon points="92,84 118,102 122,92 100,72" fill="#6e746e"/><rect x="8" y="64" width="16" height="14" fill="#c5562f"/></g>
+<rect x="103.5" y="323.5" width="34.0" height="18.0" fill="#0e0f0f"/>
+<text x="105" y="339" font-size="15" font-weight="700" fill="#e0b01f" textLength="31" lengthAdjust="spacingAndGlyphs">91%</text>
+<g transform="translate(139.0,282.5) scale(0.3125,0.3125)"><circle cx="64" cy="64" r="49" fill="none" stroke="#aab0aa" stroke-width="6"/><circle cx="64" cy="64" r="34" fill="none" stroke="#6e746e" stroke-width="5"/><circle cx="64" cy="64" r="19" fill="none" stroke="#c8372d" stroke-width="4"/><circle cx="64" cy="64" r="8" fill="#c8372d"/></g>
+<polyline points="140.0,344.0 178.0,344.0" fill="none" stroke="#c8372d" stroke-width="2"/>
+<rect x="151.5" y="323.5" width="28.0" height="18.0" fill="#0e0f0f"/>
+<text x="153" y="339" font-size="15" font-weight="700" fill="#ff8f80" textLength="25" lengthAdjust="spacingAndGlyphs">4%</text>
+<g transform="translate(97.0,347.5) scale(0.3125,0.3125)"><ellipse cx="64" cy="64" rx="50" ry="40" fill="#6e746e"/><ellipse cx="60" cy="64" rx="30" ry="26" fill="#282a29"/><circle cx="101" cy="55" r="5" fill="#c8372d"/><rect x="40" y="104" width="48" height="8" fill="#6e746e"/></g>
+<polyline points="98.0,409.0 136.0,409.0" fill="none" stroke="#c8372d" stroke-width="2"/>
+<rect x="110.5" y="388.5" width="27.0" height="18.0" fill="#0e0f0f"/>
+<text x="112" y="404" font-size="15" font-weight="700" fill="#ff8f80" textLength="24" lengthAdjust="spacingAndGlyphs">2%</text>
+<g transform="translate(139.0,347.5) scale(0.3125,0.3125)"><rect x="38" y="20" width="52" height="40" rx="8" fill="#aab0aa"/><circle cx="53" cy="37" r="5" fill="#c8372d"/><circle cx="75" cy="37" r="5" fill="#c8372d"/><rect x="32" y="64" width="64" height="44" rx="8" fill="#6e746e"/><line x1="64" y1="20" x2="64" y2="8" stroke="#aab0aa" stroke-width="4"/><circle cx="64" cy="8" r="6" fill="#c8372d"/></g>
+<polyline points="140.0,409.0 178.0,409.0" fill="none" stroke="#c8372d" stroke-width="2"/>
+<rect x="152.5" y="388.5" width="27.0" height="18.0" fill="#0e0f0f"/>
+<text x="154" y="404" font-size="15" font-weight="700" fill="#ff8f80" textLength="24" lengthAdjust="spacingAndGlyphs">2%</text>
+<rect x="232.5" y="2.5" width="41.0" height="87.0" fill="#232624" stroke="#98a498" stroke-width="2"/>
+<g transform="translate(235.0,18.0) scale(0.2812,0.2812)"><polygon points="34,20 94,20 84,70 44,70" fill="#e0b01f"/><rect x="58" y="70" width="12" height="26" fill="#e0b01f"/><rect x="40" y="96" width="48" height="12" rx="4" fill="#e0b01f"/><path d="M31 27 a17 17 0 0 0 0 34" fill="none" stroke="#e0b01f" stroke-width="6"/><path d="M97 27 a17 17 0 0 1 0 34" fill="none" stroke="#e0b01f" stroke-width="6"/></g>
+<rect x="218.5" y="62.5" width="53.0" height="22.0" fill="#0e0f0f"/>
+<text x="220" y="80" font-size="17" font-weight="700" fill="#e0b01f" textLength="49" lengthAdjust="spacingAndGlyphs">100%</text>
+<rect x="278.5" y="2.5" width="41.0" height="87.0" fill="#232624" stroke="#98a498" stroke-width="2"/>
+<g transform="translate(289.0,5.0) scale(0.1562,0.1562)"><rect x="12" y="40" width="104" height="52" rx="22" fill="#6e746e"/><rect x="30" y="58" width="20" height="6" fill="#aab0aa"/><rect x="37" y="51" width="6" height="20" fill="#aab0aa"/><circle cx="86" cy="58" r="6" fill="#c5562f"/><circle cx="100" cy="70" r="6" fill="#aab0aa"/></g>
+<rect x="280.5" y="24.5" width="37.0" height="18.0" fill="#0e0f0f"/>
+<text x="282" y="40" font-size="15" font-weight="700" fill="#e0b01f" textLength="34" lengthAdjust="spacingAndGlyphs">82%</text>
+<text x="283" y="64" font-size="13" fill="#98a498" textLength="48" lengthAdjust="spacingAndGlyphs">Leveler</text>
+<rect x="289.5" y="66.5" width="28.0" height="18.0" fill="#0e0f0f"/>
+<text x="291" y="82" font-size="15" font-weight="700" fill="#d6d9d6" textLength="25" lengthAdjust="spacingAndGlyphs">6%</text>
+<rect x="186.5" y="324.5" width="87.0" height="133.0" fill="#232624" stroke="#98a498" stroke-width="2"/>
+<g transform="translate(208.5,327.0) scale(0.3359,0.3359)"><rect x="16" y="54" width="70" height="22" rx="6" fill="#aab0aa"/><polygon points="86,52 120,30 124,42 90,66" fill="#6e746e"/><polygon points="86,78 120,100 124,88 90,64" fill="#6e746e"/></g>
+<rect x="233.5" y="369.5" width="38.0" height="18.0" fill="#0e0f0f"/>
+<text x="235" y="385" font-size="15" font-weight="700" fill="#e0b01f" textLength="34" lengthAdjust="spacingAndGlyphs">63%</text>
+<text x="200" y="430" font-size="13" fill="#98a498" textLength="63" lengthAdjust="spacingAndGlyphs">Fuel Tank</text>
+<rect x="237.5" y="434.5" width="34.0" height="18.0" fill="#0e0f0f"/>
+<text x="239" y="450" font-size="15" font-weight="700" fill="#d6d9d6" textLength="31" lengthAdjust="spacingAndGlyphs">10%</text>
+<rect x="324.5" y="2.5" width="41.0" height="87.0" fill="#1b1d1c" stroke="#6b726b" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="338" y="56" font-size="25" font-weight="700" fill="#98a498" textLength="14" lengthAdjust="spacingAndGlyphs">?</text>
+<rect x="92.5" y="276.5" width="91.0" height="137.0" fill="none" stroke="#e0b01f" stroke-width="3"/>
+</g></svg>
+<rect x="419" y="628" width="414" height="60" fill="#0e0f0f"/>
+<svg x="419" y="628" width="414" height="60" overflow="hidden"><g transform="translate(-0,-0)">
+<rect x="0.5" y="8.2" width="16.4" height="16.4" fill="#3a1512" stroke="#c8372d" stroke-width="2"/>
+<text x="25" y="23" font-size="17" fill="#98a498" textLength="48" lengthAdjust="spacingAndGlyphs">rouge</text>
+<rect x="96.8" y="8.2" width="16.4" height="16.4" fill="#1b1d1c" stroke="#c5562f" stroke-width="2"/>
+<text x="121" y="23" font-size="17" fill="#98a498" textLength="136" lengthAdjust="spacingAndGlyphs">chance rouge ★</text>
+<rect x="284.8" y="8.2" width="16.4" height="16.4" fill="#1b1d1c" stroke="#8a6a2e" stroke-width="1"/>
+<text x="309" y="23" font-size="17" fill="#98a498" textLength="46" lengthAdjust="spacingAndGlyphs">faible</text>
+<rect x="0.5" y="35.3" width="16.4" height="16.4" fill="#1b1d1c" stroke="#6b726b" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="5" y="51" font-size="15" font-weight="700" fill="#98a498" textLength="8" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="25" y="51" font-size="17" fill="#98a498" textLength="64" lengthAdjust="spacingAndGlyphs">inconnu</text>
+<text x="115" y="51" font-size="17" fill="#d6d9d6" textLength="70" lengthAdjust="spacingAndGlyphs">commun</text>
+<text x="210" y="51" font-size="17" fill="#7fb069" textLength="106" lengthAdjust="spacingAndGlyphs">peu commun</text>
+<text x="343" y="51" font-size="17" fill="#5b9bd5" textLength="34" lengthAdjust="spacingAndGlyphs">rare</text>
+</g></svg>
+</svg>
+<line x1="539.0" y1="168.7" x2="531.1" y2="168.7" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="539.0" y1="168.7" x2="531.1" y2="168.7" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M525.1 168.7 l8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="540.0" y="158.7" width="20" height="20" fill="#c5562f"/>
+<text x="550.0" y="173.7" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">1</text>
+<rect x="568" y="67.0" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="82.0" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">1</text>
+<text x="598" y="83.0" font-size="16" font-weight="700" fill="#d6d9d6">Chance d'objet rouge</text>
+<text x="598" y="103.0" font-size="12.5" font-style="italic" fill="#98a498">Red item chance for each slot,</text>
+<text x="598" y="119.0" font-size="12.5" font-style="italic" fill="#98a498">from real drop tables.</text>
+<line x1="568" y1="123.7" x2="836" y2="123.7" stroke="#202221"/>
+<line x1="33.0" y1="145.1" x2="44.1" y2="145.1" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="33.0" y1="145.1" x2="44.1" y2="145.1" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M50.1 145.1 l-8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="12.0" y="135.1" width="20" height="20" fill="#c5562f"/>
+<text x="22.0" y="150.1" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">2</text>
+<rect x="568" y="140.7" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="155.7" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">2</text>
+<text x="598" y="156.7" font-size="16" font-weight="700" fill="#d6d9d6">Carte et mode détectés</text>
+<text x="598" y="176.7" font-size="12.5" font-style="italic" fill="#98a498">Map and mode detected on their</text>
+<text x="598" y="192.7" font-size="12.5" font-style="italic" fill="#98a498">own before the raid.</text>
+<line x1="568" y1="197.3" x2="836" y2="197.3" stroke="#202221"/>
+<line x1="33.0" y1="209.0" x2="44.1" y2="209.0" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="33.0" y1="209.0" x2="44.1" y2="209.0" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M50.1 209.0 l-8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="12.0" y="199.0" width="20" height="20" fill="#c5562f"/>
+<text x="22.0" y="214.0" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">3</text>
+<rect x="568" y="214.3" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="229.3" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">3</text>
+<text x="598" y="230.3" font-size="16" font-weight="700" fill="#d6d9d6">La case que tu glisses</text>
+<text x="598" y="250.3" font-size="12.5" font-style="italic" fill="#98a498">Type, size, price and the sound</text>
+<text x="598" y="266.3" font-size="12.5" font-style="italic" fill="#98a498">it just made.</text>
+<line x1="568" y1="271.0" x2="836" y2="271.0" stroke="#202221"/>
+<line x1="539.0" y1="324.0" x2="490.3" y2="324.0" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="539.0" y1="324.0" x2="490.3" y2="324.0" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M484.3 324.0 l8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="540.0" y="314.0" width="20" height="20" fill="#c5562f"/>
+<text x="550.0" y="329.0" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">4</text>
+<rect x="568" y="288.0" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="303.0" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">4</text>
+<text x="598" y="304.0" font-size="16" font-weight="700" fill="#d6d9d6">Prix lu au survol</text>
+<text x="598" y="324.0" font-size="12.5" font-style="italic" fill="#98a498">Price read from the game tooltip</text>
+<text x="598" y="340.0" font-size="12.5" font-style="italic" fill="#98a498">when you hover a slot.</text>
+<line x1="568" y1="344.7" x2="836" y2="344.7" stroke="#202221"/>
+<line x1="33.0" y1="276.9" x2="44.1" y2="276.9" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="33.0" y1="276.9" x2="44.1" y2="276.9" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M50.1 276.9 l-8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="12.0" y="266.9" width="20" height="20" fill="#c5562f"/>
+<text x="22.0" y="281.9" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">5</text>
+<rect x="568" y="361.7" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="376.7" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">5</text>
+<text x="598" y="377.7" font-size="16" font-weight="700" fill="#d6d9d6">Les objets probables</text>
+<text x="598" y="397.7" font-size="12.5" font-style="italic" fill="#98a498">Most likely items with their odds.</text>
+<text x="598" y="413.7" font-size="12.5" font-style="italic" fill="#98a498">Red items in red.</text>
+<line x1="568" y1="418.3" x2="836" y2="418.3" stroke="#202221"/>
+<line x1="539.0" y1="228.5" x2="532.8" y2="228.5" stroke="#0e0f0f" stroke-width="5"/>
+<line x1="539.0" y1="228.5" x2="532.8" y2="228.5" stroke="#e0b01f" stroke-width="2.2"/>
+<path d="M526.8 228.5 l8 -5.5 v11 z" fill="#e0b01f" stroke="#0e0f0f" stroke-width="1"/>
+<rect x="540.0" y="218.5" width="20" height="20" fill="#c5562f"/>
+<text x="550.0" y="233.5" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">6</text>
+<rect x="568" y="435.3" width="20" height="20" fill="#c5562f"/>
+<text x="578" y="450.3" font-size="13" font-weight="700" fill="#0b0c0c" text-anchor="middle">6</text>
+<text x="598" y="451.3" font-size="16" font-weight="700" fill="#d6d9d6">La carte du marchand</text>
+<text x="598" y="471.3" font-size="12.5" font-style="italic" fill="#98a498">Every slot mapped. It follows</text>
+<text x="598" y="487.3" font-size="12.5" font-style="italic" fill="#98a498">your scroll.</text>
+</svg>
