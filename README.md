@@ -2,10 +2,11 @@
 
 # ABI Marchand
 
-**Devine ce que cache le marchand de terrain d'Arena Breakout: Infinite.**<br>
-Il te dit où sont les chances d'objet rouge, et pourquoi.
+**Devine ce que cache le marchand de terrain d'Arena Breakout: Infinite, avant d'acheter.**<br>
+Ses cargaisons sont fermées. ABI Marchand lit sa grille à l'écran, écoute le bruit de chaque objet quand tu le glisses, et te montre ce qu'il y a sans doute dedans.<br>
+Les cases qui peuvent cacher un objet rouge sont mises en avant, avec leur pourcentage, selon la carte, le mode et le prix.
 
-<sub><i>Guess what the Field Merchant of Arena Breakout: Infinite is hiding. It tells you where the red item chances are, and why.</i></sub>
+<sub><i>Guess what the Field Merchant of Arena Breakout: Infinite is hiding, before you buy. Its cargo is sealed. ABI Marchand reads its grid on screen, listens to each item's sound when you drag it, and shows what is most likely inside. Cells that may hide a red item are highlighted, with their odds for your map, mode and price.</i></sub>
 
 <br>
 
@@ -22,13 +23,38 @@ Il te dit où sont les chances d'objet rouge, et pourquoi.
 
 <br>
 
-<img src="docs/apercu.svg" width="860" alt="La fenêtre d'ABI Marchand à côté du jeu, avec ses 6 éléments expliqués">
+<img src="docs/en_jeu.jpg" width="860" alt="ABI Marchand ouvert à côté du marchand de terrain, en Confinement à l'Arsenal">
+
+<sub>Capture à l'Arsenal, en Confinement : à gauche ABI Marchand, à droite le stock du marchand.<br><i>Screenshot at the Armory, Lockdown: ABI Marchand on the left, the merchant's stock on the right.</i></sub>
 
 </div>
 
+## 🧳 Le marchand de terrain <sub><i>/ The Field Merchant</i></sub>
+
+<img src="docs/marchand_en_jeu.jpg" width="860" alt="Le marchand de terrain en raid, avec sa grille de cargaisons et la bulle de prix">
+
+En raid, le marchand vend des cargaisons fermées : tu vois leur type, leur taille et leur prix, jamais leur contenu.<br>
+<sub><i>In a raid, the merchant sells sealed cargo: you see its type, size and price, never what is inside.</i></sub>
+
 ## ✨ Ce qu'il fait <sub><i>/ What it does</i></sub>
 
-<img src="docs/fonctions.svg" width="860" alt="Reconnaît le son, lit la grille, chance de rouge, lit le prix, carte et mode, apprend en jouant">
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/appli_glisse.png" alt="Après un glissement : Hydraulic Rebar Cutter 91 %, et trois objets rouges possibles"></td>
+<td width="50%" valign="top"><img src="docs/appli_case.png" alt="Clic sur une case pas encore glissée : objets possibles et 4 % de chance de rouge"></td>
+</tr>
+<tr>
+<td valign="top"><b>Tu glisses un objet, il te dit ce que c'est.</b> Ici, une cargaison peu commune 2x3 à 270 000 : Hydraulic Rebar Cutter à 91 %.<br><sub><i>Drag an item and it tells you what it is.</i></sub></td>
+<td valign="top"><b>Tu cliques sur une case, il te dit ce qu'elle peut contenir.</b> Ici, une cargaison mystère 1x2 à 250 000 : 4 % de chance de rouge.<br><sub><i>Click a cell to see what it may hold.</i></sub></td>
+</tr>
+</table>
+
+- 🔊 **Reconnaît le son** de l'objet quand tu le glisses. <sub><i>Recognises the item's sound when you drag it.</i></sub>
+- 🗺️ **Lit la grille** du marchand et la recopie à côté, même quand tu fais défiler. <sub><i>Reads the merchant grid and mirrors it, even when you scroll.</i></sub>
+- ★ **Montre la chance de rouge** de chaque case. <sub><i>Shows each cell's red item odds.</i></sub>
+- 💰 **Lit le prix** dans la bulle du jeu quand tu survoles une case. <sub><i>Reads the price from the game's tooltip.</i></sub>
+- 📍 **Détecte la carte et le mode** (Normal, Confinement, Interdit) tout seul. <sub><i>Detects the map and mode on its own.</i></sub>
+- 🧠 **Apprend en jouant** les sons qu'il ne connaît pas encore. <sub><i>Learns unknown sounds as you play.</i></sub>
 
 ## 🚀 Installer <sub><i>/ Install</i></sub>
 
